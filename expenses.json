@@ -1,0 +1,32 @@
+{
+  "transactions": [
+    {
+      "amount": 10.0,
+      "category": "travel",
+      "description": "\"office travel\"",
+      "date": "2026-02-15",
+      "transaction_type": "expense",
+      "id": 1
+    },
+    {
+      "amount": 10.0,
+      "category": "lunch",
+      "description": "office",
+      "date": "2026-02-15",
+      "transaction_type": "expense",
+      "id": 2
+    },
+    {
+      "amount": 100.0,
+      "category": "Salary",
+      "description": "Salary",
+      "date": "2026-02-15",
+      "transaction_type": "income",
+      "id": 4
+    }
+  ],
+  "next_id": 5,
+  "monthly_budgets": {
+    "2026-02": 0.0
+  }
+}

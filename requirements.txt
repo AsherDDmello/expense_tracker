@@ -1,0 +1,9 @@
+# Expense Tracker Requirements
+# Python 3.7+ is recommended
+
+# For CLI version - no dependencies needed (uses standard library)
+
+# For Web UI version - requires:
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.17.0
